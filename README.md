@@ -30,5 +30,5 @@ A simple console-based Java application that helps users manage their personal f
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/personal-budget-tracker-java.git
+   git clone https://github.com/Rohidhs/FinScope.git
    cd personal-budget-tracker-java
